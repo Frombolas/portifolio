@@ -24,7 +24,6 @@ body{
 ::-webkit-scrollbar-track{background:var(--bg)}
 ::-webkit-scrollbar-thumb{background:var(--purple-dim);border-radius:2px}
 
-/* ─── NAV ─── */
 nav{
     position:fixed;top:0;left:0;right:0;z-index:100;
     padding:1rem 3rem;
@@ -48,7 +47,6 @@ nav{
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
 .hamburger span{display:block;width:22px;height:2px;background:var(--text);transition:.3s}
 
-/* ─── HERO ─── */
 #hero{
     min-height:100vh;display:flex;align-items:center;justify-content:center;
     padding:6rem 2rem 4rem;text-align:center;
@@ -109,7 +107,6 @@ nav{
 
 @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 
-/* ─── SECTIONS ─── */
 section{padding:5rem 2rem}
 .container{max-width:1000px;margin:0 auto}
 
@@ -123,7 +120,6 @@ section{padding:5rem 2rem}
 .section-title span{color:var(--purple-light)}
 .divider{width:28px;height:2px;background:var(--purple);border-radius:1px;margin-top:.75rem}
 
-/* ─── ABOUT ─── */
 #about{background:var(--bg-alt)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
 .about-text p{color:var(--text-dim);margin-bottom:1rem;line-height:1.85;font-size:.94rem}
@@ -138,7 +134,6 @@ section{padding:5rem 2rem}
 .info-card-label{font-size:.67rem;color:var(--purple-light);font-family:'JetBrains Mono',monospace;margin-bottom:.2rem;text-transform:uppercase;letter-spacing:.06em}
 .info-card-value{font-size:.85rem;color:var(--text);font-weight:500}
 
-/* ─── EXPERIENCE ─── */
 .timeline{position:relative;padding-left:1.75rem}
 .timeline::before{
     content:'';position:absolute;left:0;top:8px;bottom:0;width:1px;
@@ -253,16 +248,12 @@ section{padding:5rem 2rem}
     cursor:pointer;transition:background .2s;font-family:'Inter',sans-serif;
 }
 .btn-submit:hover{background:var(--purple-dim)}
-
-/* ─── FOOTER ─── */
 footer{
     text-align:center;padding:1.75rem;color:var(--text-dim);
     font-size:.76rem;border-top:1px solid var(--border);
     font-family:'JetBrains Mono',monospace;
 }
 footer span{color:var(--purple-light)}
-
-/* ─── RESPONSIVE ─── */
 @media(max-width:768px){
     nav{padding:.9rem 1.5rem}
     .nav-links{

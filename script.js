@@ -2,14 +2,12 @@ function toggleMenu() {
     document.getElementById('navLinks').classList.toggle('open');
 }
 
-// Close menu when a link is clicked
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
         document.getElementById('navLinks').classList.remove('open');
     });
 });
 
-// Scroll-reveal animations
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) entry.target.classList.add('visible');
@@ -20,7 +18,6 @@ document.querySelectorAll('.timeline-item, .edu-card, .project-card, .skill-cate
     observer.observe(el);
 });
 
-// Stagger delays for timeline items
 document.querySelectorAll('.timeline-item').forEach((el, i) => {
     el.style.transitionDelay = `${i * 0.08}s`;
 });
@@ -28,7 +25,6 @@ document.querySelectorAll('.skill-category').forEach((el, i) => {
     el.style.transitionDelay = `${i * 0.1}s`;
 });
 
-// Active nav link on scroll
 const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('.nav-links a');
 
@@ -44,7 +40,6 @@ window.addEventListener('scroll', () => {
     });
 }, { passive: true });
 
-// Contact form feedback
 function handleSubmit(e) {
     e.preventDefault();
     const btn = e.target.querySelector('.btn-submit');
